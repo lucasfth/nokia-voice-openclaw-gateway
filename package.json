@@ -18,7 +18,7 @@
     "test:python": "python3 tests/nokia-policy.py && python3 tests/nokia-packaging.py"
   },
   "dependencies": {
-    "ws": "8.21.3"
+    "ws": "8.23.0"
   },
   "devDependencies": {
     "typescript": "6.0.3",
